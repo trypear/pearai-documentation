@@ -27,7 +27,7 @@ const sidebars = {
     {
       type: 'category',
       label: '🔗 AI Tools',
-      items: ['integrations/memory'],
+      items: ['integrations/memory', 'integrations/gbr'],
     },
     {
       type: "link",
